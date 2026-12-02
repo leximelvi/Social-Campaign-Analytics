@@ -1,12 +1,14 @@
 # Athlete Social Video Campaign Analysis: Instagram, TikTok & YouTube
 
-> ⚠️ **All data in this repo is synthetic.** This project recreates my data science capstone, an analysis of a real brand campaign. The raw campaign data is confidential, so [`generate_data.py`](generate_data.py) builds fake Excel workbooks with the **same layouts and the same messiness** as the real exports. Every number is randomly generated and does not reflect the real campaign's results.
+> ⚠️ **All data in this repo is synthetic.** This project recreates an analysis I did of a real brand campaign during my data analyst internship. The raw campaign data is confidential, so [`generate_data.py`](generate_data.py) builds fake Excel workbooks with the **same layouts and the same messiness** as the real exports. Every number is randomly generated and does not reflect the real campaign's results.
 
 ![Paid delivery by player and platform](images/paid_delivery_by_player.png)
 
 ## The project
 
-One of the top five clothing brands ran a campaign aimed at younger audiences, featuring **five rising professional athletes** around the pro football draft, on **Instagram, TikTok, and YouTube**. Content ran in three series: the *Prospects Series*, *Draft Call Moments*, and the *Drafted Series* (plus three social cutdowns).
+During my data analyst internship, I analyzed a live campaign for one of the top five clothing brands. The campaign targeted younger audiences with **five rising professional athletes** around the pro football draft, across **Instagram, TikTok, and YouTube**. Content ran in three series: the *Prospects Series*, *Draft Call Moments*, and the *Drafted Series* (plus three social cutdowns).
+
+I built the campaign's wrap report and presented my findings and recommendations to the team. I also presented the project as my capstone for the NYC Data Science Academy fellowship.
 
 I combined the data from every platform to answer:
 - How did each **platform**, **athlete**, and **creative** perform?
@@ -60,7 +62,7 @@ The data arrived as five Excel workbooks from different platforms and teams. [`0
 
 ## What I improved when I revisited this project
 
-Rebuilding the analysis for this repo, I tightened up several things from my original capstone:
+Rebuilding the analysis for this repo, I tightened up several things from my original work:
 
 - **Rates are calculated from totals, never averaged or added up.** Some original charts averaged each row's view rate, or added up CTRs across rows. That gives a tiny audience group the same weight as a huge one, and a sum of CTRs isn't a CTR. Every rate now divides total clicks (or views) by total impressions.
 - **Pie charts only show shares of a total.** Rates like view rate are now bar charts, since pie slices of rates add up to a meaningless 100%.
