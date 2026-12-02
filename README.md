@@ -1,8 +1,6 @@
 # Athlete Social Video Campaign Analysis: Instagram, TikTok & YouTube
 
-> ⚠️ **All data in this repo is synthetic.** This project recreates my data science capstone, an analysis of a real brand campaign. The raw campaign data is confidential, so [`generate_data.py`](generate_data.py) builds fake Excel workbooks with the **same layouts and the same messiness** as the real exports. Every number is randomly generated.
->
-> **For the real results**, read my write-up: [Social Media Campaign Capstone Project](https://nycdatascience.com/blog/student-works/social-media-campaign-capstone-project/).
+> ⚠️ **All data in this repo is synthetic.** This project recreates my data science capstone, an analysis of a real brand campaign. The raw campaign data is confidential, so [`generate_data.py`](generate_data.py) builds fake Excel workbooks with the **same layouts and the same messiness** as the real exports. Every number is randomly generated and does not reflect the real campaign's results.
 
 ![Paid delivery by player and platform](images/paid_delivery_by_player.png)
 
